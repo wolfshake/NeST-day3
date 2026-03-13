@@ -1,0 +1,18 @@
+<div class="d-flex justify-content-evenly flex-wrap mt-5">
+
+
+
+@for (item of courses; track item.id) {
+<div class="card" style="width: 18rem; margin-bottom: 15px;">
+    <img src="{{ item.image }}"
+        class="card-img-top" alt="...">
+    <div class="card-body">
+        <h5 class="card-title">{{ item.title }}</h5>
+        <p class="card-text">{{ item.description }}</p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+</div>
+} @empty {
+<li>There are no items.</li>
+}
+</div>
